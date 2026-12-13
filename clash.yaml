@@ -4,15 +4,77 @@ proxies:
   name: 🌐-vmess-001
   network: tcp
   port: 1270
-  server: 193.108.117.61
-  servername: 193.108.117.61
+  server: 38.128.66.212
+  servername: 38.128.66.212
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 🌐-vmess-002
+  network: tcp
+  port: 1270
+  server: 172.111.36.123
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: 🌐-vless-003
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  server: 82.39.171.12
+  servername: yahoo.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🌐-vless-004
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: '01'
+  server: 62.210.91.2
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🌐-vless-005
+  network: tcp
+  port: 18563
+  reality-opts:
+    public-key: aFbCyrLOre-V3ORpBjqenGfDt62Ng_i1sSq-DmZHVgc
+    short-id: 89e0494514ec
+  server: 90.156.218.126
+  servername: www.oracle.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: fe46a700-2331-4940-9b05-21c9d5ae87b1
+- name: 🌐-vless-006
+  network: ws
+  port: 627
+  server: 142.91.101.39
+  servername: 2-gys60wmzb6bqzd.qpsjn114hh3vlph9z60sesz0agjawpwroneg.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 60895c89-44ea-41ec-bbde-f016f95b7635
 - grpc-opts:
     grpc-service-name: ''
-  name: 🌐-vless-002
+  name: 🌐-vless-007
   network: grpc
   port: 443
   server: 144.31.171.1
@@ -21,9 +83,33 @@ proxies:
   type: vless
   udp: true
   uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+- flow: xtls-rprx-vision
+  name: 🌐-vless-008
+  network: tcp
+  port: 8443
+  server: 196.198.111.213
+  servername: 6b128932-v4.cervantes.org.uk
+  tls: true
+  type: vless
+  udp: true
+  uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🌐-vless-003
+  name: 🌐-vless-009
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
+  server: 163.128.99.186
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🌐-vless-010
   network: tcp
   port: 443
   reality-opts:
@@ -37,250 +123,199 @@ proxies:
   uuid: 8d87ed9f-5bca-4414-ad98-34ed9ffc7c21
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: 🌐-vless-004
+  name: 🌐-vless-011
   network: tcp
   port: 443
   reality-opts:
-    public-key: HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs
-    short-id: 7a76f3c4b9dd
-  server: 152.53.236.22
+    public-key: zn1jAkO7M5Uxt0efmijQMBlhYEdiWbI-q-r98hn39U8
+    short-id: ae003b493b7cb759
+  server: 82.148.230.249
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 308e77f3-497c-44e9-bdd7-fef91bde53ac
+- client-fingerprint: firefox
+  name: 🌐-vless-012
+  network: xhttp
+  port: 443
+  reality-opts:
+    public-key: B4NK8UZflXK2SI7P6wvCbfSw0wspQRO0ElZM30gc_1E
+    short-id: ''
+  server: 2.27.27.33
+  servername: pimg.mycdn.me
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43948542-5c01-4fc3-bf42-e339e9ca3fbe
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🌐-vless-013
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  server: 85.208.86.249
+  servername: user-ru24.nfnpx.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+- name: 🌐-vless-014
+  network: tcp
+  port: 443
+  server: 185.189.195.19
+  servername: ktbglppbcjbtwbwidu.fcloudservices.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 00000000-0000-0001-0000-000000000000
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🌐-vless-015
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4
+    short-id: 1e9a49dd374c1191
+  server: 82.118.16.189
   servername: www.cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: 711c018e-2692-4aa8-93f3-544d83fcd16c
-- name: 🌐-vless-005
-  network: ws
+  uuid: 29f178f7-f96f-46ba-8fc0-bbcd690ba788
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: 🌐-vless-016
+  network: tcp
   port: 443
-  server: 51.38.71.147
-  servername: uk1.connectsuite.org
+  reality-opts:
+    public-key: 8hnBOcqsETW6u3TchfqlE0Y7wZ002v60fPlFM1qrww4
+    short-id: ad9e6079
+  server: 8.220.198.29
+  servername: www.cloudflare.com
   tls: true
   type: vless
   udp: true
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      Host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
-- grpc-opts:
-    grpc-service-name: lqf494l6wg00q71y
-  name: 🌐-vless-006
-  network: grpc
-  port: 443
-  server: 187.55.160.179
-  servername: alder-fen.cdn.cachefleet.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 64823d63-d6d6-4d49-8e21-980bf0a029e1
-- name: 🌐-hysteria2-007
-  password: FuxeHy2_2026Pass
-  port: 443
-  server: oracle.fuxe-source.top
-  skip-cert-verify: true
-  sni: oracle.fuxe-source.top
-  type: hysteria2
-- name: 🌐-hysteria2-008
+  uuid: 91d2a8f3-6eb0-4b6a-a8f7-0beabcf06fb7
+- name: 🌐-hysteria2-017
   password: f87376e17da040ed04c9665ce8972930
   port: 50160
   server: 138.2.73.238
   skip-cert-verify: true
   sni: www.bing.com
   type: hysteria2
-- name: 🌐-hysteria2-009
-  password: fce629d692a7b1ad71a17dae29d8b3c6
-  port: 8443
-  server: 172.87.24.53
-  skip-cert-verify: true
-  sni: hy2k2p.local
-  type: hysteria2
-- name: 🌐-hysteria2-010
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152-69-231-175.liao.kdns.fr
-  skip-cert-verify: true
-  sni: 152-69-231-175.liao.kdns.fr
-  type: hysteria2
-- name: 🌐-hysteria2-011
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  port: 50160
-  server: 152.69.231.175
-  skip-cert-verify: true
-  sni: 152-69-231-175.liao.kdns.fr
-  type: hysteria2
-- name: 🌐-hysteria2-012
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: vpn-hk-004.fastervpn.world
-  skip-cert-verify: true
-  sni: vpn-hk-004.fastervpn.world
-  type: hysteria2
-- name: 🌐-hysteria2-013
+- name: 🌐-hysteria2-018
   password: dongtaiwang.com
   port: 23456
   server: 198.247.124.187
   skip-cert-verify: true
   sni: www.bing.com
   type: hysteria2
-- name: 🌐-hysteria2-014
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 13.36.234.11
-  skip-cert-verify: true
-  sni: vpn-fr-001.fastervpn.world
-  type: hysteria2
-- name: 🌐-hysteria2-015
-  password: 84a506ca5aca505696a454d828420b3f
-  port: 50160
-  server: 140.238.213.114
-  skip-cert-verify: true
-  sni: www.bing.com
-  type: hysteria2
-- name: 🌐-hysteria2-016
-  password: 0debbafb-d40b-43ec-81e8-1d2566d714c1
-  port: 443
-  server: 82.24.142.18
-  skip-cert-verify: true
-  sni: fr3.umarketvpn.pro
-  type: hysteria2
-- name: 🌐-hysteria2-017
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-  port: 443
-  server: 202.146.222.54
-  skip-cert-verify: true
-  sni: vpn-hk-004.fastervpn.world
-  type: hysteria2
-- name: 🌐-hysteria2-018
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  port: 443
-  server: 50.7.38.243
-  skip-cert-verify: true
-  sni: promo.betust.net
-  type: hysteria2
 - name: 🌐-hysteria2-019
-  password: FuxeHy2_2026Pass
+  password: e91a08fa-f796-45e9-a55d-a9c814ccb556
   port: 443
-  server: 38.207.136.9
-  skip-cert-verify: true
-  sni: jp.fuxe-source.top
+  server: 138.124.8.54
+  skip-cert-verify: false
+  sni: fenko.roytg.com
   type: hysteria2
 - name: 🌐-hysteria2-020
-  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
   port: 443
-  server: 3.16.50.88
-  skip-cert-verify: true
-  sni: vpn-us-004.fastervpn.world
+  server: 45.139.196.56
+  skip-cert-verify: false
+  sni: edge1.oneokser.com
   type: hysteria2
 - name: 🌐-hysteria2-021
-  password: d4ca9415f0eac7897472e1e5b86d2e96
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   port: 443
-  server: promo.betust.net
-  skip-cert-verify: true
-  sni: promo.betust.net
+  server: 66.90.116.144
+  skip-cert-verify: false
+  sni: app.streamru30.net
   type: hysteria2
-- cipher: aes-256-gcm
-  name: 🌐-shadowsocks-022
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-sg9385.shopingggg.ir
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
+- name: 🌐-hysteria2-022
+  password: 106a7dd1-8701-4016-82fb-eb75226390ff
+  port: 443
+  server: status.kwaratskhelia.top
+  skip-cert-verify: false
+  sni: status.kwaratskhelia.top
+  type: hysteria2
+- cipher: chacha20-ietf-poly1305
   name: 🌐-shadowsocks-023
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-sg9462.shopingggg.ir
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  port: 8080
+  server: 193.29.139.212
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
   name: 🌐-shadowsocks-024
-  password: ySGkGhr2sKHV
+  password: SWBJ2eOCrLJkAAA
   port: 443
-  server: leviko-fr4843.shopingggg.ir
+  server: 136.176.66.193
   type: ss
   udp: true
-- cipher: 2022-blake3-aes-256-gcm
+- cipher: aes-256-gcm
   name: 🌐-shadowsocks-025
-  password: YoO9WHQgblEYq9YHR2AFambKt8ADad0PI5LcUR7Jnj8=:ZvE6yOKUS+F+zMe5989Mnx84et61Y37233tXqMqtSmc=
-  port: 8444
-  server: 5.8.34.93
+  password: '123456'
+  port: 5555
+  server: 47.74.9.21
   type: ss
   udp: true
 - cipher: aes-256-gcm
   name: 🌐-shadowsocks-026
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: leviko-us1843.shopingggg.ir
+  server: 193.151.160.9
   type: ss
   udp: true
 - cipher: aes-256-gcm
   name: 🌐-shadowsocks-027
-  password: VMCcuRGQhsEH3Btw
-  port: 8388
-  server: 103.115.18.178
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.127
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
+- cipher: aes-256-gcm
   name: 🌐-shadowsocks-028
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.193
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.36
   type: ss
   udp: true
 - cipher: aes-256-gcm
   name: 🌐-shadowsocks-029
-  password: '123456'
-  port: 5555
-  server: 47.91.18.202
-  type: ss
-  udp: true
-- cipher: aes-128-gcm
-  name: 🌐-shadowsocks-030
-  password: Bwlqh7GcFB
-  port: 53758
-  server: jpa.123069.xyz
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.230.230.18
   type: ss
   udp: true
 - cipher: aes-256-gcm
+  name: 🌐-shadowsocks-030
+  password: '123456'
+  port: 5555
+  server: 8.216.11.25
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
   name: 🌐-shadowsocks-031
-  password: zSunMiUr7ietj7Fr
-  port: 8388
-  server: 212.192.12.120
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.156
   type: ss
   udp: true
 - cipher: aes-256-gcm
   name: 🌐-shadowsocks-032
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 95.215.201.18
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
   type: ss
   udp: true
-- cipher: aes-256-gcm
+- cipher: 2022-blake3-chacha20-poly1305
   name: 🌐-shadowsocks-033
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.22.17.129
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🌐-shadowsocks-034
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.22.17.219
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🌐-shadowsocks-035
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 167.88.63.99
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: 🌐-shadowsocks-036
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: leviko-it5253.shopingggg.ir
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  port: 443
+  server: 13.36.169.59
   type: ss
   udp: true
 proxy-groups:
@@ -288,27 +323,27 @@ proxy-groups:
   type: url-test
   proxies:
   - 🌐-vmess-001
-  - 🌐-vless-002
+  - 🌐-vmess-002
   - 🌐-vless-003
   - 🌐-vless-004
   - 🌐-vless-005
   - 🌐-vless-006
-  - 🌐-hysteria2-007
-  - 🌐-hysteria2-008
-  - 🌐-hysteria2-009
-  - 🌐-hysteria2-010
-  - 🌐-hysteria2-011
-  - 🌐-hysteria2-012
-  - 🌐-hysteria2-013
-  - 🌐-hysteria2-014
-  - 🌐-hysteria2-015
-  - 🌐-hysteria2-016
+  - 🌐-vless-007
+  - 🌐-vless-008
+  - 🌐-vless-009
+  - 🌐-vless-010
+  - 🌐-vless-011
+  - 🌐-vless-012
+  - 🌐-vless-013
+  - 🌐-vless-014
+  - 🌐-vless-015
+  - 🌐-vless-016
   - 🌐-hysteria2-017
   - 🌐-hysteria2-018
   - 🌐-hysteria2-019
   - 🌐-hysteria2-020
   - 🌐-hysteria2-021
-  - 🌐-shadowsocks-022
+  - 🌐-hysteria2-022
   - 🌐-shadowsocks-023
   - 🌐-shadowsocks-024
   - 🌐-shadowsocks-025
@@ -320,9 +355,6 @@ proxy-groups:
   - 🌐-shadowsocks-031
   - 🌐-shadowsocks-032
   - 🌐-shadowsocks-033
-  - 🌐-shadowsocks-034
-  - 🌐-shadowsocks-035
-  - 🌐-shadowsocks-036
   url: http://www.gstatic.com/generate_204
   interval: 300
   tolerance: 50
