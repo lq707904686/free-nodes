@@ -12,7 +12,7 @@
 
 > 优先用 jsDelivr 链接导入：国内直连 raw.githubusercontent.com 常常失败，jsDelivr 稳得多。
 
-## 这一版（2026-12-13）
+## 这一版（2026-12-20）
 
 - 130 个节点：100 个 TLS 节点（VLESS Reality 为主，99 VLESS + 1 VMess）+ 15 个 Hysteria2 + 15 个 Shadowsocks
 - **全部非 Cloudflare 出口**：有意避开 CF 线，只补 VPS 直连节点，和现有 CF 订阅互补
